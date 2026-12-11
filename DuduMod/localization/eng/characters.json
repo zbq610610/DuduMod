@@ -1,0 +1,16 @@
+{
+  "DUDUMOD-DUDU.title": "嘟嘟",
+  "DUDUMOD-DUDU.titleObject": "嘟嘟",
+  "DUDUMOD-DUDU.description": "嘟嘟。\n积攒[gold]嘟嘟能量[/gold]，在第5点时[gold]变身[/gold]！",
+  "DUDUMOD-DUDU.pronounSubject": "它",
+  "DUDUMOD-DUDU.pronounObject": "它",
+  "DUDUMOD-DUDU.possessiveAdjective": "它的",
+  "DUDUMOD-DUDU.pronounPossessive": "它的",
+  "DUDUMOD-DUDU.goldMonologue": "嘟嘟！",
+  "DUDUMOD-DUDU.eventDeathPrevention": "嘟嘟还不能倒下。",
+  "DUDUMOD-DUDU.aromaPrinciple": "[sine]嘟……[/sine]",
+  "DUDUMOD-DUDU.cardsModifierTitle": "嘟嘟卡牌",
+  "DUDUMOD-DUDU.cardsModifierDescription": "嘟嘟的卡牌会出现在奖励和商店中。",
+  "DUDUMOD-DUDU.banter.alive.endTurnPing": "嘟！",
+  "DUDUMOD-DUDU.banter.dead.endTurnPing": "嘟……"
+}

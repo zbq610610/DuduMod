@@ -1,0 +1,9 @@
+<Project>
+    <!-- 本机路径写在 local.props（不进仓库），例子：
+         <Project><PropertyGroup>
+           <GodotPath>C:/megadot/MegaDot_v4.5.1-stable_mono_win64.exe</GodotPath>
+           <Sts2Path>D:/SteamLibrary/steamapps/common/Slay the Spire 2</Sts2Path>  （找不到游戏时才需要）
+         </PropertyGroup></Project>
+         导出用的 MegaDot / Godot mono 版本必须是 4.5.1，更新的版本导出的 .pck 游戏不会加载。 -->
+    <Import Project="local.props" Condition="Exists('local.props')"/>
+</Project>

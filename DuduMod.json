@@ -1,0 +1,20 @@
+{
+  "id": "DuduMod",
+  "name": "嘟嘟 (Dudu)",
+  "author": "DUDU",
+  "description": "新角色：嘟嘟。积攒嘟嘟能量，第5点时变身！",
+  "version": "v0.2.0",
+  "min_game_version": "0.115.0",
+  "has_pck": true,
+  "has_dll": true,
+  "dependencies": [
+    {
+      "id": "BaseLib",
+      "min_version": "3.4.9"
+    },
+    {
+      "id": "STS2-RitsuLib"
+    }
+  ],
+  "affects_gameplay": true
+}

@@ -1,0 +1,12 @@
+.godot/
+bin/
+obj/
+*.user
+.idea/
+
+# 本机路径
+local.props
+# Godot 把对照表误当翻译表生成的文件
+卡牌对照表.csv.import
+卡牌对照表.*.translation
+preview.png
